@@ -8,6 +8,6 @@ const port = process.env.PORT;
 await bootstrap(app, express);
 app.listen(port, () =>
   console.log(
-    chalk.bgGreen(chalk.blue(`Example app listening on port ${port}!`))
+    chalk.bgGreen(chalk.blue(`Example app listening on port: ${port}!`))
   )
 );
